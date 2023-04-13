@@ -1,4 +1,3 @@
-# Артем | Role and Goals
 # Role
 В проекте «Solving Quadratic Equation» моя роль – Middle Programmer. В мои задачи входит:
 
